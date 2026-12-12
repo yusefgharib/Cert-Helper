@@ -1,0 +1,176 @@
+
+Fetching documentation for: https://learn.microsoft.com/en-us/troubleshoot/entra/welcome-entra/
+================================================================================
+  Scanning: https://learn.microsoft.com/en-us/troubleshoot/entra/welcome-entra/
+
+No documentation sets found under https://learn.microsoft.com/en-us/troubleshoot/entra/welcome-entra/;
+the page belongs to the documentation set rooted at https://learn.microsoft.com/en-us/troubleshoot/entra/
+
+  Product: Microsoft Entra troubleshooting documentation
+  Output directory: output\Microsoft Entra troubleshooting documentation/
+
+Found 1 documentation set(s):
+  1. https://learn.microsoft.com/en-us/troubleshoot/entra/
+
+Downloading 1 PDF(s)...
+
+  [1/1] https://learn.microsoft.com/en-us/troubleshoot/entra/
+      Saved: output\Microsoft Entra troubleshooting documentation\entra.pdf (25.9 MB)
+
+================================================================================
+All done! 1 downloaded, 0 skipped (already existed), 0 failed.
+Output is in 'output\Microsoft Entra troubleshooting documentation/'
+
+Fetching documentation for: https://learn.microsoft.com/en-us/entra/
+================================================================================
+  Scanning: https://learn.microsoft.com/en-us/entra/
+  Scanning: https://learn.microsoft.com/en-us/entra/agent-id/
+  Scanning: https://learn.microsoft.com/en-us/entra/external-id/
+  Scanning: https://learn.microsoft.com/en-us/entra/global-secure-access/
+  Scanning: https://learn.microsoft.com/en-us/entra/id-governance/
+  Scanning: https://learn.microsoft.com/en-us/entra/id-protection/
+  Scanning: https://learn.microsoft.com/en-us/entra/identity/
+  Scanning: https://learn.microsoft.com/en-us/entra/verified-id/
+  Scanning: https://learn.microsoft.com/en-us/entra/workload-id/
+  Scanning: https://learn.microsoft.com/en-us/entra/identity-platform/
+  Scanning: https://learn.microsoft.com/en-us/entra/msal/dotnet/
+  Scanning: https://learn.microsoft.com/en-us/entra/msal/python/
+
+  Product: Microsoft Entra documentation
+  Output directory: output\Microsoft Entra documentation/
+
+Found 32 documentation set(s):
+  1. https://learn.microsoft.com/en-us/entra/
+  2. https://learn.microsoft.com/en-us/entra/agent-id/
+  3. https://learn.microsoft.com/en-us/entra/architecture/
+  4. https://learn.microsoft.com/en-us/entra/external-id/
+  5. https://learn.microsoft.com/en-us/entra/fundamentals/
+  6. https://learn.microsoft.com/en-us/entra/global-secure-access/
+  7. https://learn.microsoft.com/en-us/entra/id-governance/
+  8. https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/
+  9. https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/
+  10. https://learn.microsoft.com/en-us/entra/id-protection/
+  11. https://learn.microsoft.com/en-us/entra/identity-platform/
+  12. https://learn.microsoft.com/en-us/entra/identity/app-provisioning/
+  13. https://learn.microsoft.com/en-us/entra/identity/app-proxy/
+  14. https://learn.microsoft.com/en-us/entra/identity/authentication/
+  15. https://learn.microsoft.com/en-us/entra/identity/conditional-access/
+  16. https://learn.microsoft.com/en-us/entra/identity/devices/
+  17. https://learn.microsoft.com/en-us/entra/identity/domain-services/
+  18. https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/
+  19. https://learn.microsoft.com/en-us/entra/identity/hybrid/
+  20. https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/
+  21. https://learn.microsoft.com/en-us/entra/identity/monitoring-health/
+  22. https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/
+  23. https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/
+  24. https://learn.microsoft.com/en-us/entra/identity/saas-apps/
+  25. https://learn.microsoft.com/en-us/entra/identity/users/
+  26. https://learn.microsoft.com/en-us/entra/msal/
+  27. https://learn.microsoft.com/en-us/entra/msal/dotnet/
+  28. https://learn.microsoft.com/en-us/entra/msal/python/
+  29. https://learn.microsoft.com/en-us/entra/security-copilot/
+  30. https://learn.microsoft.com/en-us/entra/standards/
+  31. https://learn.microsoft.com/en-us/entra/verified-id/
+  32. https://learn.microsoft.com/en-us/entra/workload-id/
+
+Downloading 32 PDF(s)...
+
+  [1/32] https://learn.microsoft.com/en-us/entra/
+      Already exists, skipping: output\Microsoft Entra documentation\entra.pdf
+
+  [2/32] https://learn.microsoft.com/en-us/entra/agent-id/
+      Already exists, skipping: output\Microsoft Entra documentation\agent-id.pdf
+
+  [3/32] https://learn.microsoft.com/en-us/entra/architecture/
+      Already exists, skipping: output\Microsoft Entra documentation\architecture.pdf
+
+  [4/32] https://learn.microsoft.com/en-us/entra/external-id/
+      Already exists, skipping: output\Microsoft Entra documentation\external-id.pdf
+
+  [5/32] https://learn.microsoft.com/en-us/entra/fundamentals/
+      Already exists, skipping: output\Microsoft Entra documentation\fundamentals.pdf
+
+  [6/32] https://learn.microsoft.com/en-us/entra/global-secure-access/
+      Already exists, skipping: output\Microsoft Entra documentation\global-secure-access.pdf
+
+  [7/32] https://learn.microsoft.com/en-us/entra/id-governance/
+      Already exists, skipping: output\Microsoft Entra documentation\id-governance.pdf
+
+  [8/32] https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/
+      Already exists, skipping: output\Microsoft Entra documentation\id-governance\privileged-identity-management.pdf
+
+  [9/32] https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/
+      Already exists, skipping: output\Microsoft Entra documentation\id-governance\tenant-governance.pdf
+
+  [10/32] https://learn.microsoft.com/en-us/entra/id-protection/
+      Already exists, skipping: output\Microsoft Entra documentation\id-protection.pdf
+
+  [11/32] https://learn.microsoft.com/en-us/entra/identity-platform/
+      Already exists, skipping: output\Microsoft Entra documentation\identity-platform.pdf
+
+  [12/32] https://learn.microsoft.com/en-us/entra/identity/app-provisioning/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\app-provisioning.pdf
+
+  [13/32] https://learn.microsoft.com/en-us/entra/identity/app-proxy/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\app-proxy.pdf
+
+  [14/32] https://learn.microsoft.com/en-us/entra/identity/authentication/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\authentication.pdf
+
+  [15/32] https://learn.microsoft.com/en-us/entra/identity/conditional-access/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\conditional-access.pdf
+
+  [16/32] https://learn.microsoft.com/en-us/entra/identity/devices/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\devices.pdf
+
+  [17/32] https://learn.microsoft.com/en-us/entra/identity/domain-services/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\domain-services.pdf
+
+  [18/32] https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\enterprise-apps.pdf
+
+  [19/32] https://learn.microsoft.com/en-us/entra/identity/hybrid/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\hybrid.pdf
+
+  [20/32] https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\managed-identities-azure-resources.pdf
+
+  [21/32] https://learn.microsoft.com/en-us/entra/identity/monitoring-health/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\monitoring-health.pdf
+
+  [22/32] https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\multi-tenant-organizations.pdf
+
+  [23/32] https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\role-based-access-control.pdf
+
+  [24/32] https://learn.microsoft.com/en-us/entra/identity/saas-apps/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\saas-apps.pdf
+
+  [25/32] https://learn.microsoft.com/en-us/entra/identity/users/
+      Already exists, skipping: output\Microsoft Entra documentation\identity\users.pdf
+
+  [26/32] https://learn.microsoft.com/en-us/entra/msal/
+      Already exists, skipping: output\Microsoft Entra documentation\msal.pdf
+
+  [27/32] https://learn.microsoft.com/en-us/entra/msal/dotnet/
+      Already exists, skipping: output\Microsoft Entra documentation\msal\dotnet.pdf
+
+  [28/32] https://learn.microsoft.com/en-us/entra/msal/python/
+      Already exists, skipping: output\Microsoft Entra documentation\msal\python.pdf
+
+  [29/32] https://learn.microsoft.com/en-us/entra/security-copilot/
+      Already exists, skipping: output\Microsoft Entra documentation\security-copilot.pdf
+
+  [30/32] https://learn.microsoft.com/en-us/entra/standards/
+      Already exists, skipping: output\Microsoft Entra documentation\standards.pdf
+
+  [31/32] https://learn.microsoft.com/en-us/entra/verified-id/
+      Already exists, skipping: output\Microsoft Entra documentation\verified-id.pdf
+
+  [32/32] https://learn.microsoft.com/en-us/entra/workload-id/
+      Already exists, skipping: output\Microsoft Entra documentation\workload-id.pdf
+
+================================================================================
+All done! 0 downloaded, 32 skipped (already existed), 0 failed.
+Output is in 'output\Microsoft Entra documentation/'
